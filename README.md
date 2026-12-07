@@ -41,9 +41,16 @@ sound effects are not touched.
 
 ## Install
 
-The launcher's file drop does not accept `.hmod` files. Put the file in the instance's game folder:
+**From GitHub:** give the Horizon launcher this link, either on its Mods page or on the command line, then
+**Build** and **Play**. Read the native code notice first.
 
-1. Copy `dist/horizon_soundtrack.hmod` into `<game folder>/horizon-native-mods/` (create the folder if it
+```sh
+horizon-launcher mods add-github https://github.com/Agentpuggles/horizon-soundtrack-control
+```
+
+**By hand:** the launcher's file drop does not accept `.hmod` files, so:
+
+1. Download `horizon_soundtrack.hmod` from the [latest release](https://github.com/Agentpuggles/horizon-soundtrack-control/releases/latest) and copy it into `<game folder>/horizon-native-mods/` (create the folder if it
    is missing). The default instance's game folder on Linux is `~/.local/share/horizon/`.
 2. Reopen the launcher's Mods page and switch the mod on. Read the native code notice.
 3. Choose **Build**, then press **Play**.
