@@ -42,7 +42,8 @@ sound effects are not touched.
 ## Install
 
 **From GitHub:** give the Horizon launcher this link, either on its Mods page or on the command line, then
-**Build** and **Play**. Read the native code notice first.
+**Build** and **Play**. Read the native code notice first. If you have never allowed native mods, the
+command stops and says so: allow them in the launcher under Settings, Storage.
 
 ```sh
 horizon-launcher mods add-github https://github.com/Agentpuggles/horizon-soundtrack-control
