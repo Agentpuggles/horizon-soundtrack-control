@@ -1,0 +1,830 @@
+{
+  "t.game.a_familiar_room": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/a_familiar_room",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.an_ordinary_day": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/an_ordinary_day",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.ancestry": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/ancestry",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.below_and_above": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/below_and_above",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.broken_clocks": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/broken_clocks",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.bromeliad": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/bromeliad",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.clark": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/clark",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.comforting_memories": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/comforting_memories",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.creative.aria_math": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/creative/aria_math",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.creative.biome_fest": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/creative/biome_fest",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.creative.blind_spots": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/creative/blind_spots",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.creative.dreiton": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/creative/dreiton",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.creative.haunt_muskie": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/creative/haunt_muskie",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.creative.taswell": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/creative/taswell",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.crescent_dunes": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/crescent_dunes",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.danny": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/danny",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.deeper": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/deeper",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.dry_hands": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/dry_hands",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.ebb": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/ebb",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.echo_in_the_wind": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/echo_in_the_wind",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.eld_unknown": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/eld_unknown",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.end.alpha": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/end/alpha",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.end.boss": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/end/boss",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.end.the_end": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/end/the_end",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.endless": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/endless",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.featherfall": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/featherfall",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.fireflies": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/fireflies",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.floating_dream": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/floating_dream",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.haggstrom": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/haggstrom",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.home": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/home",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.infinite_amethyst": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/infinite_amethyst",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.key": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/key",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.komorebi": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/komorebi",
+        "stream": true,
+        "volume": 0.8
+      }
+    ]
+  },
+  "t.game.left_to_bloom": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/left_to_bloom",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.lilypad": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/lilypad",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.living_mice": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/living_mice",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.memories": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/memories",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.mice_on_venus": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/mice_on_venus",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.minecraft": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/minecraft",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.nether.ballad_of_the_cats": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/nether/ballad_of_the_cats",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.nether.concrete_halls": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/nether/concrete_halls",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.nether.crimson_forest.chrysopoeia": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/nether/crimson_forest/chrysopoeia",
+        "stream": true,
+        "volume": 0.5
+      }
+    ]
+  },
+  "t.game.nether.dead_voxel": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/nether/dead_voxel",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.nether.nether_wastes.rubedo": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/nether/nether_wastes/rubedo",
+        "stream": true,
+        "volume": 0.5
+      }
+    ]
+  },
+  "t.game.nether.soulsand_valley.so_below": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/nether/soulsand_valley/so_below",
+        "stream": true,
+        "volume": 0.5
+      }
+    ]
+  },
+  "t.game.nether.warmth": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/nether/warmth",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.nightly": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/nightly",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.one_more_day": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/one_more_day",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.os_piano": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/os_piano",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.oxygene": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/oxygene",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.pokopoko": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/pokopoko",
+        "stream": true,
+        "volume": 0.8
+      }
+    ]
+  },
+  "t.game.puzzlebox": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/puzzlebox",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.shores": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/shores",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.stand_tall": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/stand_tall",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.subwoofer_lullaby": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/subwoofer_lullaby",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.swamp.aerie": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/swamp/aerie",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.swamp.firebugs": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/swamp/firebugs",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.swamp.labyrinthine": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/swamp/labyrinthine",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.sweden": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/sweden",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.watcher": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/watcher",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.water.axolotl": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/water/axolotl",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.water.dragon_fish": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/water/dragon_fish",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.water.shuniji": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/water/shuniji",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.wending": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/wending",
+        "stream": true,
+        "volume": 0.4
+      }
+    ]
+  },
+  "t.game.wet_hands": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/wet_hands",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.game.yakusoku": {
+    "sounds": [
+      {
+        "name": "minecraft:music/game/yakusoku",
+        "stream": true,
+        "volume": 0.8
+      }
+    ]
+  },
+  "t.menu.beginning_2": {
+    "sounds": [
+      {
+        "name": "minecraft:music/menu/beginning_2",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.menu.floating_trees": {
+    "sounds": [
+      {
+        "name": "minecraft:music/menu/floating_trees",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.menu.moog_city_2": {
+    "sounds": [
+      {
+        "name": "minecraft:music/menu/moog_city_2",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.menu.mutation": {
+    "sounds": [
+      {
+        "name": "minecraft:music/menu/mutation",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.records.11": {
+    "sounds": [
+      {
+        "name": "minecraft:records/11",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.records.13": {
+    "sounds": [
+      {
+        "name": "minecraft:records/13",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.records.5": {
+    "sounds": [
+      {
+        "name": "minecraft:records/5",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.records.blocks": {
+    "sounds": [
+      {
+        "name": "minecraft:records/blocks",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.records.bounce": {
+    "sounds": [
+      {
+        "name": "minecraft:records/bounce",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.records.cat": {
+    "sounds": [
+      {
+        "name": "minecraft:records/cat",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.records.chirp": {
+    "sounds": [
+      {
+        "name": "minecraft:records/chirp",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.records.creator": {
+    "sounds": [
+      {
+        "name": "minecraft:records/creator",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.records.creator_music_box": {
+    "sounds": [
+      {
+        "name": "minecraft:records/creator_music_box",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.records.far": {
+    "sounds": [
+      {
+        "name": "minecraft:records/far",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.records.lava_chicken": {
+    "sounds": [
+      {
+        "name": "minecraft:records/lava_chicken",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.records.mall": {
+    "sounds": [
+      {
+        "name": "minecraft:records/mall",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.records.mellohi": {
+    "sounds": [
+      {
+        "name": "minecraft:records/mellohi",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.records.otherside": {
+    "sounds": [
+      {
+        "name": "minecraft:records/otherside",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.records.pigstep": {
+    "sounds": [
+      {
+        "name": "minecraft:records/pigstep",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.records.precipice": {
+    "sounds": [
+      {
+        "name": "minecraft:records/precipice",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.records.relic": {
+    "sounds": [
+      {
+        "name": "minecraft:records/relic",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.records.stal": {
+    "sounds": [
+      {
+        "name": "minecraft:records/stal",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.records.strad": {
+    "sounds": [
+      {
+        "name": "minecraft:records/strad",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.records.tears": {
+    "sounds": [
+      {
+        "name": "minecraft:records/tears",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.records.wait": {
+    "sounds": [
+      {
+        "name": "minecraft:records/wait",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  },
+  "t.records.ward": {
+    "sounds": [
+      {
+        "name": "minecraft:records/ward",
+        "stream": true,
+        "volume": 1.0
+      }
+    ]
+  }
+}

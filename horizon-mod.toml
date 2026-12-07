@@ -1,0 +1,15 @@
+id = "horizon_soundtrack"
+name = "Horizon Soundtrack Control"
+version = "1.0.0"
+description = "Your soundtrack, your rules. Hear only C418 and Xbox 360 Edition music everywhere, see what is playing with an animated popup, and manage every song from one screen (press M)."
+authors = ["Agentpuggles"]
+license = "MIT"
+credits = "Music by C418. Inspired by Zac's Music Control and Music Machine."
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+
+[native]
+game = "26.3"
+horizon = "11cd4438f756aa5ed1fb90802dfde0cf7a9e38be"
+mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"

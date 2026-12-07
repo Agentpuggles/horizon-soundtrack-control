@@ -1,0 +1,5 @@
+/target
+/.horizon
+/dist
+/.claude
+__pycache__/
